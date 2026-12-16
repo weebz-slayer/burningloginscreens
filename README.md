@@ -1,4 +1,4 @@
-# burningloginscreens
+# fireloginscreens
 
 Login Screens 3.3.5
 
@@ -13,3 +13,15 @@ https://github.com/user-attachments/assets/aaac5b9c-3c5c-4a9e-bdc1-a2bac6e4b83d
 https://github.com/user-attachments/assets/77255982-1802-4e0d-b5cb-6a0b38c4848f
 
 </div>
+
+## Features
+- 4 animated backgrounds.
+- Redesigned character list with name, level and class.
+- Refreshed Characters List with new animated backgrounds for each races.
+- Refreshed and redesigned Characters Creation with animated backgrounds for each races and new layout.
+- Redesigned Realms list.
+
+  
+## Install
+1. Copy patch-w.MPQ into the Data folder of your client.
+2. Start the game.
